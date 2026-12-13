@@ -1,0 +1,39 @@
+
+ELEVATE LABS - TASK 1
+DATA CLEANING SUMMARY
+
+Dataset: Customer Personality Analysis
+
+Original Records: 2240
+Final Records: 2240
+
+Missing Income Values Filled: 24
+Median Income Used: 51381.5
+
+Duplicate Rows Found: 0
+
+Column Names:
+Standardized into lowercase format.
+
+Text Values:
+Leading and trailing spaces removed.
+
+Date Format:
+Converted into datetime format.
+
+Data Types:
+Numeric and date columns checked and converted.
+
+Missing Values Remaining:
+0
+
+Duplicate Rows Remaining:
+0
+
+Unusual Values:
+Birth years before 1900 and income above 200000
+were flagged for manual review.
+
+Conclusion:
+The dataset has been cleaned and exported
+for further analysis.
